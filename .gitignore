@@ -1,0 +1,13 @@
+# Ignore object files
+*.o 
+
+# Ignore compiled binary
+hd
+hex_dumper
+
+# Ignore gdb history
+.gdb_history
+**/.gdb_history
+
+# Ignore Vim swap files 
+*.swp 
